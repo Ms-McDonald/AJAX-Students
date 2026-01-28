@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Carousel</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet"
+    >
+
+    <style>
+        body {
+            background-color: #18212a;
+        }
+
+        h1 {
+            color: #a6a8ab;
+        }
+
+        .student-card {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <h1 class="text-center mb-4">Student Information</h1>
+
+    <!-- Carousel -->
+    <div id="studentCarousel" class="carousel slide" data-interval="false" data-bs-ride="carousel">
+
+        <div class="carousel-inner" id="carouselContent">
+
+            <!-- ONE STUDENT SLIDE (CREATED WITH JS) -->
+
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#studentCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#studentCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</div>
+
+<!-- Bootstrap 5 JS -->
+<script src="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js">
+</script>
+<script src="test.js"></script>
+</body>
+</html>
